@@ -1,0 +1,9 @@
+{
+  "name": "梦笺 · 手机投票计分",
+  "short_name": "梦笺",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#2b1a0f",
+  "theme_color": "#2b1a0f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

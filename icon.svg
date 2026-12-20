@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#5b3a22"/><stop offset="1" stop-color="#24150b"/></radialGradient>
+    <radialGradient id="r" gradientUnits="userSpaceOnUse" cx="25" cy="24" r="38" fx="29" fy="17">
+      <stop offset="0" stop-color="#fffaf0"/><stop offset=".5" stop-color="#efe6d2"/><stop offset="1" stop-color="#8f7d5e"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <circle cx="50" cy="14" r="5" fill="#f6e3b0" opacity=".9"/>
+  <g transform="translate(6 5)">
+    <ellipse cx="24" cy="52.5" rx="17" ry="3.2" fill="rgba(0,0,0,.4)"/>
+    <g fill="url(#r)">
+      <path d="M26.5 21C24.5 13 24.6 5 27.6 2.2c2.6-1.6 4.4 4 4 11.5z"/>
+      <path d="M30.5 19.5c.2-7.8 2.2-15.6 5.8-16.8 3-.6 2.8 7.2-.4 14.4z"/>
+      <circle cx="33" cy="23" r="8.6"/>
+      <path d="M7.5 50.5C3.6 44 5 33.5 13 29.3c6-3 14-2.2 18.2 2.2 3.8 4 5.6 10 5.8 15h3.2c2 0 3 1.6 2.2 4z"/>
+      <circle cx="7.8" cy="38.5" r="4.4"/>
+    </g>
+    <circle cx="36.4" cy="22" r="1.15" fill="rgba(20,5,0,.6)"/>
+  </g>
+</svg>
